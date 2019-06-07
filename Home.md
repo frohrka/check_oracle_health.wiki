@@ -395,7 +395,7 @@ After unpacking the archive ./configure is called. With ./configure –help some
 # Download
 check_oracle_health-3.1.2.2.tar.gz
 
-# [Changelog](ChangeLog.md)
+# [Changelog](https://github.com/frohrka/check_oracle_health/blob/master/CHANGELOG.md)
 
 # Copyright
 
